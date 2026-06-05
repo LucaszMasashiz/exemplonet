@@ -160,7 +160,7 @@ p {
         </div>
 
         <div class="info">
-            <strong>Atualizado em</strong>
+            <strong>Atualizado em:</strong>
             <span>{{dataAtualizacao}}</span>
         </div>
 
